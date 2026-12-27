@@ -3,3 +3,5 @@ kit.tar.gz
 /output/
 __pycache__/
 transcripts.tar.gz
+usage.jsonl
+prompt-watch.txt
